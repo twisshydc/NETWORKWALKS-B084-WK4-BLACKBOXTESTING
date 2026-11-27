@@ -9,16 +9,13 @@
 
 | Item | Details |
 |---|---|
-| Penetration Tester | [Your name] |
-| Batch | [Your batch] |
+| Penetration Tester | Trisha Gayle Dela Cruz |
+| Batch | B084 |
 | Assessment Dates | November 24–27, 2026 |
 | Module | Week 4 — Mediroza |
 | Target | Mediroza General Hospital training website |
 | Environment | Windows, Oracle VirtualBox, Kali Linux |
 | Assessment Type | Black-box web application penetration testing |
-| Authorization | Instructor-assigned training exercise, as stated by the tester |
-| Classification | Restricted training evidence |
-| Status | Report prepared; limitations noted below |
 
 ---
 
@@ -225,29 +222,4 @@ I organized the collected evidence into findings, assessed the potential impact,
 
 Through this project, I learned that security weaknesses are not limited to login forms. Weak document passwords, hidden metadata, and legacy backup storage can also expose confidential information. My evidence shows that the three reports were retrieved and opened, and that staff backup content was visible. The screenshots do not establish the initial login method, whether the backup was accessible without authentication, or the complete shareholder records. These limitations are retained rather than claiming unsupported results.
 
-# 8. Evidence Collected
 
-All 20 numbered screenshots are referenced in Section 4 and stored in the `screenshots/` folder. The images are redacted copies; original evidence should be retained privately. The report does not reproduce passwords, patient records or confidential staff data.
-
-| Figure | Evidence file |
-|---|---|
-| 1 | `01-curl-headers.png` |
-| 2 | `02-wafw00f.png` |
-| 3 | `03-dnsrecon-attempt.png` |
-| 4 | `04-whatweb.png` |
-| 5 | `05-whois-attempt.png` |
-| 6 | `06-theharvester.png` |
-| 7 | `07-patient-dashboard.png` |
-| 8 | `08-report1-password-recovery.png` |
-| 9 | `09-report1-password-prompt.png` |
-| 10 | `10-report1-opened.png` |
-| 11 | `11-second-password-match.png` |
-| 12 | `12-report2-opened.png` |
-| 13 | `13-dictionary-exhaustion.png` |
-| 14 | `14-extended-dictionary-match.png` |
-| 15 | `15-report3-opened.png` |
-| 16 | `16-report1-metadata.png` |
-| 17 | `17-report2-metadata.png` |
-| 18 | `18-report3-metadata.png` |
-| 19 | `19-legacy-directory-listing.png` |
-| 20 | `20-database-backup-exposure.png` |
