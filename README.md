@@ -1,5 +1,5 @@
 # PENETRATION TESTING REPORT
-### Mediroza General Hospital — Web Application VAPT
+### Mediroza General Hospital 
 
 **W4-PM-FINAL | CYBERSECURITY & ETHICAL HACKING | NETWORKWALKS**
 
